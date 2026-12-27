@@ -5,7 +5,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-msdakot-181717?style=flat&logo=github&logoColor=white)](https://github.com/msdakot)
 [![Substack](https://img.shields.io/badge/Substack-AiNormie-FF6719?style=flat&logo=substack&logoColor=white)](https://msdakot.substack.com/)
 
-San Francisco, USA. Full Stack AI Scientist with 5+ years of experience.
+San Francisco, USA. AI Scientist with 5+ years of experience.
 AI-native Builder. Currently building open source AI agent infrastructure and developer tools.
 
 
